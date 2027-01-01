@@ -26,7 +26,8 @@ export default function UniverseOptIn() {
     } catch { setNotice("Interactive graphics are unavailable. Explore the static links above."); }
   }
   return <><section className="una-wrap py-8">
-    <div className="flex flex-wrap gap-4 mb-5"><Link href="/work" className="inline-flex items-center min-h-[44px] underline text-white">Selected work</Link><Link href="/services" className="inline-flex items-center min-h-[44px] underline text-white">Services</Link><Link href="/contact" className="inline-flex items-center min-h-[44px] underline text-white">Contact</Link></div>
+    <div className="flex flex-wrap gap-4 mb-5"><Link href="/divisions" className="inline-flex items-center min-h-[44px] underline text-white">Explore our ventures</Link><Link href="/work" className="inline-flex items-center min-h-[44px] underline text-white">Selected work</Link><Link href="/services" className="inline-flex items-center min-h-[44px] underline text-white">Services</Link><Link href="/contact" className="inline-flex items-center min-h-[44px] underline text-white">Contact</Link></div>
+    <ul className="flex flex-wrap gap-4 mb-5" aria-label="Explore individual ventures">{[["techunaverse-ai","TechUnaVerse AI"],["una-studios","UNA Studios"],["una","UNA Apparel"],["builduna","BuildUNA"],["una-makers-lab","UNA Makers Lab"]].map(([slug,label]) => <li key={slug}><Link className="inline-flex items-center min-h-[44px] underline text-white" href={`/divisions/${slug}`}>{label}</Link></li>)}</ul>
     <button type="button" className="una-btn border-white" onClick={() => { if(active) setActive(false); else start(); }}>{active ? "Close interactive universe" : "Start interactive universe"}</button>
     {notice && <p role="status" className="mt-4">{notice}</p>}
   </section>{active && <JourneyBoundary><UniverseJourneyCanvas /></JourneyBoundary>}</>;
