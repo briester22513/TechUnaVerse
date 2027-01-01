@@ -141,28 +141,28 @@ export default function Contact() {
             <form onSubmit={handleSubmit} className="flex flex-col gap-4">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div className="flex flex-col gap-1.5">
-                  <label className="text-[0.8rem] font-semibold text-slate-300">First Name *</label>
-                  <input name="first_name" type="text" placeholder="Jane" required className={inputCls} />
+                  <label htmlFor="contact-first_name" className="text-[0.8rem] font-semibold text-slate-300">First Name *</label>
+                  <input id="contact-first_name" name="first_name" type="text" placeholder="Jane" required className={inputCls} />
                 </div>
                 <div className="flex flex-col gap-1.5">
-                  <label className="text-[0.8rem] font-semibold text-slate-300">Last Name *</label>
-                  <input name="last_name" type="text" placeholder="Smith" required className={inputCls} />
+                  <label htmlFor="contact-last_name" className="text-[0.8rem] font-semibold text-slate-300">Last Name *</label>
+                  <input id="contact-last_name" name="last_name" type="text" placeholder="Smith" required className={inputCls} />
                 </div>
               </div>
 
               <div className="flex flex-col gap-1.5">
-                <label className="text-[0.8rem] font-semibold text-slate-300">Email Address *</label>
-                <input name="email" type="email" placeholder="jane@yourcompany.com" required className={inputCls} />
+                <label htmlFor="contact-email" className="text-[0.8rem] font-semibold text-slate-300">Email Address *</label>
+                <input id="contact-email" name="email" type="email" placeholder="jane@yourcompany.com" required className={inputCls} />
               </div>
 
               <div className="flex flex-col gap-1.5">
-                <label className="text-[0.8rem] font-semibold text-slate-300">Company / Organization</label>
-                <input name="company" type="text" placeholder="Your Company Name" className={inputCls} />
+                <label htmlFor="contact-company" className="text-[0.8rem] font-semibold text-slate-300">Company / Organization</label>
+                <input id="contact-company" name="company" type="text" placeholder="Your Company Name" className={inputCls} />
               </div>
 
               <div className="flex flex-col gap-1.5">
-                <label className="text-[0.8rem] font-semibold text-slate-300">Service Interested In *</label>
-                <select name="service" required className={`${inputCls} bg-[#0F1535] cursor-pointer`}>
+                <label htmlFor="contact-service" className="text-[0.8rem] font-semibold text-slate-300">Service Interested In *</label>
+                <select id="contact-service" name="service" required className={`${inputCls} bg-[#0F1535] cursor-pointer`}>
                   <option value="">Select a service...</option>
                   {SERVICES.map(({ group, options }) => (
                     <optgroup key={group} label={group}>
@@ -175,12 +175,12 @@ export default function Contact() {
               </div>
 
               <div className="flex flex-col gap-1.5">
-                <label className="text-[0.8rem] font-semibold text-slate-300">Tell Us About Your Project</label>
-                <textarea name="message" placeholder="What challenge are you trying to solve? What does success look like for you?" rows={5} className={`${inputCls} resize-y`} />
+                <label htmlFor="contact-message" className="text-[0.8rem] font-semibold text-slate-300">Tell Us About Your Project</label>
+                <textarea id="contact-message" name="message" placeholder="What challenge are you trying to solve? What does success look like for you?" rows={5} className={`${inputCls} resize-y`} />
               </div>
 
               {status === "error" && (
-                <p className="text-red-400 text-[0.83rem] bg-[rgba(239,68,68,0.08)] border border-[rgba(239,68,68,0.2)] rounded-[8px] px-4 py-2.5">
+                <p role="alert" className="text-red-400 text-[0.83rem] bg-[rgba(239,68,68,0.08)] border border-[rgba(239,68,68,0.2)] rounded-[8px] px-4 py-2.5">
                   {errorMsg}
                 </p>
               )}

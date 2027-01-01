@@ -211,3 +211,5 @@ body:has(.una-page),body:has(.una-contact) { background:#f7f5f0; color:#202224; 
 .una-contact button[type="submit"]{background:#233b50!important;color:#fff!important;}
 @media(max-width:740px){.una-wrap,.una-nav-inner{width:calc(100% - 36px);}.una-hero,.una-split,.una-project,.una-capabilities,.una-process,.una-footer-inner{grid-template-columns:1fr;}.una-hero{min-height:0;}.una-feature{max-width:480px;}.una-project:nth-child(even) .una-art{order:0;}.una-menu{display:block;}.una-nav-links{display:none;position:absolute;top:100%;left:0;right:0;padding:18px;background:#f7f5f0;border-bottom:1px solid #d6d0c5;flex-direction:column;align-items:stretch;gap:8px;}.una-nav-links.is-open{display:flex;}.una-nav-links a{padding:8px 12px;}.una-section{scroll-margin-top:80px;}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important;}.reveal{opacity:1!important;transform:none!important;transition:none!important;}}
+
+.una-contact .text-red-400{color:#9e3c34!important}

@@ -4,10 +4,7 @@ import dynamic from "next/dynamic";
 const UniverseJourney = dynamic(() => import("./UniverseJourney"), {
   ssr: false,
   loading: () => (
-    <div
-      style={{ height: "580vh", background: "#080C22" }}
-      className="relative"
-    />
+    <div role="status" style={{ minHeight: "180px" }} className="p-6">Loading the interactive universe…</div>
   ),
 });
 
