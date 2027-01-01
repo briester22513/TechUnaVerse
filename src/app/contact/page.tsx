@@ -5,6 +5,7 @@ import ScrollReveal from "@/components/ScrollReveal";
 type Status = "idle" | "loading" | "success" | "error";
 
 const SERVICES = [
+  { group: "Featured packages", options: ["AI Opportunity Audit ($350)", "Digital Business Launch (from $1,500)", "UNA Automate (from $1,500)", "Managed support (from $299/month)", "Creative brand inquiry"] },
   { group: "AI Consulting", options: [
     "Web Strategy Consultation ($150)",
     "AI Strategy Session ($250)",
@@ -62,11 +63,11 @@ export default function Contact() {
   }
 
   return (
-    <div className="pt-20 pb-20 px-6 lg:px-10 max-w-5xl mx-auto">
+    <div className="una-contact pt-12 pb-20 px-6 lg:px-10 max-w-5xl mx-auto">
       <ScrollReveal>
         <span className="text-[0.75rem] font-bold uppercase tracking-widest text-purple2">Let&apos;s Connect</span>
         <h1 className="font-serif text-[clamp(2.2rem,5vw,3.2rem)] font-black leading-tight mt-2 mb-3">
-          Ready to <span className="text-gold">Build</span> Together?
+          Tell us about your project.
         </h1>
         <p className="text-slate-400 max-w-[520px] leading-[1.8] mb-12">
           Tell us about your project or challenge. We&apos;ll follow up within 24 hours to schedule a discovery call.
