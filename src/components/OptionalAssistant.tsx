@@ -1,0 +1,1 @@
+"use client";import {usePathname} from "next/navigation";import TyChatbot from "@/components/TyChatbot";export default function OptionalAssistant(){const path=usePathname();return path==="/contact"?<TyChatbot/>:null;}
